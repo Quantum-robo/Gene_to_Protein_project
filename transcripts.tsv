@@ -1,0 +1,2 @@
+seqnames	start	end	width	strand	tx_id	tx_biotype	tx_cds_seq_start	tx_cds_seq_end	gene_id	tx_support_level	tx_id_version	gc_content	tx_external_name	tx_is_canonical	tx_name	gene_name
+12	68154768	68159740	4973	-	ENST00000229135	protein_coding	68155353	68159615	ENSG00000111537	1	ENST00000229135.4	35.7555739058629	IFNG-201	1	ENST00000229135	IFNG
